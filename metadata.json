@@ -1,0 +1,6 @@
+{
+  "name": "EcoSync",
+  "description": "EcoSync is an interactive home resource synchronizer that displays real-time energy & water usage, configures automations, and optimizes consumption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
